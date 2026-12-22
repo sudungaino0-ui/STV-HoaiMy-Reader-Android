@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">STV Audio - Hoài My</string>
+    <string name="btn_read">Đọc (Hoài My)</string>
+    <string name="btn_pause">Tạm dừng</string>
+    <string name="btn_timer">Hẹn giờ tắt</string>
+    <string name="btn_fresh_reload">Tải mới</string>
+</resources>
